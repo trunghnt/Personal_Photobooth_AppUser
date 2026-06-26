@@ -1,0 +1,6 @@
+module Photobooth
+
+ImageDisplay 1.0 ImageDisplay.qml
+FrameRenderer 1.0  FrameRendere.qml
+PhotoSlot 1.0 PhotoSlot.qml
+

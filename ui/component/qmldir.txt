@@ -1,0 +1,7 @@
+module Photobooth
+
+AppButton 1.0 AppButton.qml
+Clockcountdown 1.0  Clockcoutdown.qml
+SubjectFrame 1.0 SubjectFrame.qml
+Background 1.0 Background.qml
+WaitingConnect 1.0 WaitingConnect.qml
